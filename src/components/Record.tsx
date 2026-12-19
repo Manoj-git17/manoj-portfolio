@@ -4,10 +4,10 @@ import { BookOpen, CheckCircle, GraduationCap, Award, Clock, Check, Terminal } f
 
 export const Record: React.FC = () => {
   const stats = [
-    { number: String(PORTFOLIO_DATA.projects.length).padStart(2, '0'), label: 'Systems Built', sublabel: 'Data pipelines, applied AI & full-stack applications' },
+    { number: String(PORTFOLIO_DATA.projects.length).padStart(2, '0'), label: 'Deployed Projects', sublabel: 'Public full-stack AI & data engineering repositories' },
     { number: '38/38', label: 'Pytest Suite', sublabel: 'Automated tests passing on DataPulse backend' },
     { number: '07', label: 'Technical Domains', sublabel: 'Machine learning, data systems & backend APIs' },
-    { number: '2029', label: 'B.Tech AI & DS', sublabel: '3rd Semester undergraduate, Bengaluru, India' },
+    { number: '2029', label: 'B.Tech AI & DS', sublabel: 'Entering 4th Semester (Jan 2027), NIAT · SGU Kolhapur' },
   ];
 
   const chronologicalTimeline = [
@@ -17,35 +17,8 @@ export const Record: React.FC = () => {
       badge: 'FOUNDATION',
       category: 'Academic Rigor',
       description:
-        'Established strong first-principles grounding in discrete mathematics, linear algebra, object-oriented software engineering, and computational memory hierarchies.',
+        'Started B.Tech AI & DS at NIAT, Sanjay Ghodawat University, Kolhapur. Built first-principles grounding in discrete mathematics, linear algebra, object-oriented programming, and core computer science.',
       deliverables: ['Discrete Math & Linear Algebra', 'Data Structures in C++', 'Git Version Hygiene'],
-    },
-    {
-      period: '2025 – 2026',
-      title: 'Algorithmic Systems & Graph Traversal Lab',
-      badge: 'SYSTEMS // C++17',
-      category: 'Data Structures',
-      description:
-        'Engineered modern C++17 implementations of fundamental data structures, graph representations, and pathfinding algorithms (BFS, DFS, Dijkstra).',
-      deliverables: ['Modern C++17 RAII pointers', 'O(V + E) shortest paths', 'Asymptotic complexity benchmarks'],
-    },
-    {
-      period: 'EARLY 2026',
-      title: 'Automated Tabular Data Ingestion & Sanitization Engine',
-      badge: 'DATA PIPELINE',
-      category: 'Data Engineering',
-      description:
-        'Constructed a deterministic Python pipeline for processing tabular datasets with chunk-based streaming, schema type assertions, and statistical outlier filtering.',
-      deliverables: ['Streaming chunk processing', 'IQR & Z-score outlier detection', 'Deterministic transforms'],
-    },
-    {
-      period: 'MID 2026',
-      title: 'Predictive Classifier Workbench & Cross-Validation Lab',
-      badge: 'APPLIED AI',
-      category: 'Machine Learning',
-      description:
-        'Conducted comparative classification benchmarks across logistic regression, decision trees, and k-NN with strict train/test split isolation during feature scaling.',
-      deliverables: ['Stratified 5-Fold validation', 'Feature transformation pipelines', 'ROC-AUC & confusion matrix metrics'],
     },
     {
       period: '2026 · FLAGSHIP',
@@ -59,10 +32,10 @@ export const Record: React.FC = () => {
     {
       period: '2026 · APPLIED AI SAAS',
       title: 'TaskFlow — AI-Powered Task Manager SaaS',
-      badge: 'GEMINI 1.5 // SAAS',
+      badge: 'GEMINI // SAAS',
       category: 'Applied AI & Web',
       description:
-        'Engineered an intelligent task management SaaS utilizing Google Gemini 1.5 for automated daily schedule synthesis, goal decomposition, and productivity analytics. Backed by SQLite and Express.',
+        'Engineered an AI-powered task management application utilizing Google Gemini for automated daily schedule synthesis, goal decomposition, and productivity tracking. Backed by SQLite and Express.',
       deliverables: ['Gemini prompt pipeline', 'JWT auth & SQLite storage', 'Live SaaS deployed on Render'],
     },
   ];
@@ -76,25 +49,11 @@ export const Record: React.FC = () => {
         'Automated test suite verifying ETL validation, relational star schema queries, and FastAPI REST endpoints on the DataPulse repository.',
     },
     {
-      title: 'Production Deployments on Render & Vercel',
+      title: 'Public Deployments on Render & Vercel',
       tag: 'CLOUD DEPLOYMENT',
       metric: 'DEPLOYED LIVE',
       description:
-        'Configured full-stack microservices with automated GitHub CI/CD integration, persistent database schemas, and CORS security hardening.',
-    },
-    {
-      title: 'Isolated ML Preprocessing Pipeline',
-      tag: 'DATA SCIENCE',
-      metric: 'SPLIT INTEGRITY',
-      description:
-        'Implemented strict train/test data separation using Scikit-Learn transformers fitted exclusively on training splits with stratified cross-validation.',
-    },
-    {
-      title: 'Structured C++17 Resource Management',
-      tag: 'SYSTEMS RIGOR',
-      metric: 'RAII PATTERNS',
-      description:
-        'Implemented graph traversals and tree structures in modern C++17 with RAII pointers and comprehensive edge-case test harnesses.',
+        'Built full-stack applications with persistent database schemas and CORS configuration, deployed publicly on Vercel and Render.',
     },
   ];
 
@@ -226,6 +185,9 @@ export const Record: React.FC = () => {
                 <h4 className="font-display uppercase text-2xl text-[#F2EFE6] tracking-tight">
                   {PORTFOLIO_DATA.education.degree}
                 </h4>
+                <div className="font-mono text-xs text-[#FFD60A] font-medium">
+                  {PORTFOLIO_DATA.education.institution}
+                </div>
                 <div className="font-mono text-xs text-[#F2EFE6]/70">
                   Current Status: {PORTFOLIO_DATA.education.currentStatus} · Expected Graduation: {PORTFOLIO_DATA.education.expectedGraduation}
                 </div>
@@ -260,7 +222,7 @@ export const Record: React.FC = () => {
                   <CheckCircle className="w-3.5 h-3.5 text-[#FFD60A]" />
                   First-Principles Engineering
                 </span>
-                <span className="text-[#FFD60A]">ACCREDITED 2026</span>
+                <span className="text-[#FFD60A]">CLASS OF 2029</span>
               </div>
             </div>
           </div>
@@ -279,11 +241,11 @@ export const Record: React.FC = () => {
               </h3>
             </div>
             <span className="font-mono text-xs text-[#0E0E0E]/70 mt-2 sm:mt-0 uppercase font-semibold">
-              EVIDENCE-BASED · AUDITED MILESTONES
+              EVIDENCE-BASED · PUBLIC REPOSITORIES
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {verifiedAchievements.map((item, i) => (
               <div
                 key={i}

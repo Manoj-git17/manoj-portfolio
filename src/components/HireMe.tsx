@@ -46,7 +46,7 @@ export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
             &amp; COLLABORATIONS.
           </h2>
           <p className="font-mono text-xs sm:text-sm text-[#6B6862] mt-4 uppercase tracking-wider leading-relaxed">
-            Actively exploring AI/ML, Data Science, and Software Engineering internship positions.
+            {PORTFOLIO_DATA.personal.internshipAvailability}
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
                 <Calendar className="w-3.5 h-3.5 text-[#0E0E0E]" /> AVAILABILITY
               </span>
               <p className="text-[#0E0E0E] font-bold text-sm">
-                Open to Internship Roles
+                Jan 2027 · Up to 6 months
               </p>
             </div>
 
@@ -77,7 +77,7 @@ export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
                 <MapPin className="w-3.5 h-3.5 text-[#0E0E0E]" /> LOCATION &amp; MODALITY
               </span>
               <p className="text-[#0E0E0E] font-bold text-sm">
-                Bengaluru · Remote / Hybrid / On-site
+                Remote · Bengaluru · Pune · Hyderabad
               </p>
             </div>
           </div>

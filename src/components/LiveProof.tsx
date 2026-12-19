@@ -21,42 +21,28 @@ interface CommitDisplay {
   url: string;
 }
 
-// Fallback real commits from repository history if GitHub API is rate-limited
+// Fallback entries pointing to real public repositories if GitHub API is rate-limited
 const FALLBACK_COMMITS: CommitDisplay[] = [
   {
-    sha: 'a8b1c4e',
-    message: 'feat: integrate Google Gemini 1.5 task decomposition & SQLite store',
+    sha: 'repo',
+    message: 'TaskFlow — AI-powered task manager with Google Gemini API & SQLite',
     repoName: 'Manoj-git17/ai-task-manager',
-    timeAgo: 'Recently',
+    timeAgo: 'Public',
     url: 'https://github.com/Manoj-git17/ai-task-manager',
   },
   {
-    sha: '9c98dad',
-    message: 'feat: integrate Star Schema data warehouse & FastAPI backend',
+    sha: 'repo',
+    message: 'DataPulse — Star schema data warehouse, ETL pipeline & FastAPI backend',
     repoName: 'Manoj-git17/DataPulse',
-    timeAgo: 'Recently',
+    timeAgo: 'Public',
     url: 'https://github.com/Manoj-git17/DataPulse',
-  },
-  {
-    sha: '3b890fa',
-    message: 'test: verify 38/38 unit and integration tests passing in Pytest',
-    repoName: 'Manoj-git17/DataPulse',
-    timeAgo: 'Recently',
-    url: 'https://github.com/Manoj-git17/DataPulse',
-  },
-  {
-    sha: '8fa1c09',
-    message: 'perf: optimize tabular chunk ingestion and memory profiling',
-    repoName: 'Manoj-git17/data-pipeline-insights',
-    timeAgo: 'Recently',
-    url: 'https://github.com/Manoj-git17/data-pipeline-insights',
   },
   {
     sha: '47cc9e6',
-    message: 'feat: add DataPulse live demo and recruiter documentation',
+    message: 'feat: add DataPulse live demo to portfolio',
     repoName: 'Manoj-git17/manoj-portfolio',
-    timeAgo: 'Recently',
-    url: 'https://github.com/Manoj-git17/manoj-portfolio',
+    timeAgo: 'Public',
+    url: 'https://github.com/Manoj-git17/manoj-portfolio/commit/47cc9e6',
   },
 ];
 
@@ -189,7 +175,7 @@ export const LiveProof: React.FC = () => {
 
           <div className="mt-4 md:mt-0 font-mono text-xs text-[#F2EFE6]/70 flex items-center gap-2">
             <RefreshCw className={`w-3.5 h-3.5 text-[#FFD60A] ${loading ? 'animate-spin' : ''}`} />
-            <span>STATUS: {sourceNote} · BENGALURU, KA</span>
+            <span>STATUS: {sourceNote} · KOLHAPUR, MH</span>
           </div>
         </div>
 
@@ -247,7 +233,7 @@ export const LiveProof: React.FC = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#FFD60A] text-[#0E0E0E] font-bold text-[11px] uppercase hover:bg-[#ffe043] transition-colors"
                     >
-                      <span>Diff</span>
+                      <span>View</span>
                       <ArrowUpRight className="w-3 h-3" />
                     </a>
                   </div>
@@ -357,10 +343,10 @@ export const LiveProof: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-[#0E0E0E] border border-[#F2EFE6]/10 space-y-2">
                   <div className="flex items-center gap-2 font-mono text-xs text-[#FFD60A] font-bold">
                     <ShieldCheck className="w-4 h-4 text-[#FFD60A]" />
-                    <span>ALGORITHMIC FOUNDATIONS IN CODEBASE</span>
+                    <span>PUBLIC REPOSITORIES</span>
                   </div>
                   <p className="font-mono text-xs text-[#F2EFE6]/70 leading-relaxed">
-                    Foundational data structures, balanced search trees, and asymptotic graph traversals (BFS, DFS, Dijkstra) are verified in C++17 inside the public repository catalog.
+                    Source code for DataPulse, TaskFlow, and this portfolio is publicly available on GitHub under @Manoj-git17.
                   </p>
                 </div>
               )}

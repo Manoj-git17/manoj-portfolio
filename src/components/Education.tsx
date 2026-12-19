@@ -37,6 +37,10 @@ export const Education: React.FC = () => {
                 {education.degree}
               </h3>
 
+              <p className="text-[14px] sm:text-[15px] font-medium text-[#0071E3]">
+                {education.institution}
+              </p>
+
               <p className="text-[14.5px] sm:text-[16px] text-[#424245] leading-relaxed max-w-2xl">
                 {education.overview}
               </p>

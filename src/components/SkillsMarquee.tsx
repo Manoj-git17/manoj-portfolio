@@ -11,14 +11,13 @@ const SKILLS_LIST = [
   'STAR SCHEMA',
   'PANDAS',
   'SQLAlchemy',
-  'C++17',
+  'C++',
   'MACHINE LEARNING',
   'ETL PIPELINES',
   'TAILWIND CSS',
   'VITE',
-  'DETERMINISTIC SYSTEMS',
+  'REST APIS',
   'THREE.JS',
-  'VALGRIND VERIFIED',
 ];
 
 export const SkillsMarquee: React.FC = () => {

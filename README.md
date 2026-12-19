@@ -1,6 +1,6 @@
 # Manoj — Editorial AI & Data Science Engineering Dossier
 
-A bold, editorial magazine-style portfolio and technical dossier for **Manoj**, an Artificial Intelligence and Data Science engineering student (B.Tech '29).
+A bold, editorial magazine-style portfolio and technical dossier for **Manoj P.S.**, an Artificial Intelligence and Data Science engineering student at **NIAT, Sanjay Ghodawat University, Kolhapur** (Entering 4th Semester in Jan 2027, B.Tech '29).
 
 Designed for recruiters to grasp Manoj's core technical competencies, inspect verified code and architecture, and contact him within 30 seconds.
 
@@ -12,8 +12,8 @@ Designed for recruiters to grasp Manoj's core technical competencies, inspect ve
 
 1. **10-Second Recruiter Hero (`#subject`)**:
    - Heavy condensed display type (`Anton` / `Bebas Neue`) paired with elegant serif accents (`Instrument Serif`) and monospace metadata.
-   - Pulsing "Open to work" status chip with location (`Bengaluru, Karnataka`).
-   - Clear 10-second candidate line: Target role (`AI & Data Engineering / Software Engineering Intern`) + Availability (`Summer 2025`).
+   - Pulsing "Open to internships" status chip with location (`Chitradurga, Karnataka · Studying in Kolhapur`).
+   - Clear 10-second candidate line: Target role (`AI/ML, Data Science & Software Engineering Intern`) + Availability (`Open to AI/ML, Data Science & Software Engineering internships from Jan 2027 for up to 6 months — remote, or on-site in Bengaluru, Pune, or Hyderabad.`).
    - Two streamlined action buttons: "View case files" & "Download resume".
    - Authentic portrait cutout with hover depth and interactive torchlight spotlight.
 
@@ -22,10 +22,10 @@ Designed for recruiters to grasp Manoj's core technical competencies, inspect ve
      1. **The Problem**
      2. **Engineering Approach**
      3. **SVG Architecture Flow Diagram** (e.g. `[Raw Tabular Ingestion] → [FastAPI / Pandas ETL] → [Star Schema DB] → [React 19 Dashboard]`)
-     4. **Measured Concrete Result** (e.g. 38/38 passing tests, 0% data leakage, <0.8ms inference latency)
+     4. **Measured Concrete Result** (e.g. 38/38 passing Pytests on DataPulse, live Render deployment for TaskFlow)
      5. **Deployed Tech Stack**
-   - Active "Live Demo" and "GitHub" buttons on all projects.
-   - Flagship Project: **DataPulse** (AI-Powered Data Analytics Platform).
+   - Active "Live Demo" and "GitHub" buttons on both public deployed projects.
+   - Public Projects: **DataPulse** (AI-Powered Business Analytics Platform) and **TaskFlow** (AI-Powered Task Management).
 
 3. **Live Proof Section (`#live-proof`)**:
    - Live public GitHub activity fetched dynamically via GitHub Public API (`https://api.github.com/users/Manoj-git17/events/public`).
@@ -46,12 +46,12 @@ Designed for recruiters to grasp Manoj's core technical competencies, inspect ve
 5. **Recruiter Shortcuts & Executive Brief (`?` Shortcut)**:
    - Sticky `FOR RECRUITERS [?]` navigation pill and global keyboard shortcut (`?` key).
    - 1-screen summary: target role, top 3 engineering capabilities, best project with 1-line reason, education, and direct contact.
-   - 1-click **Copy Email** button with an instant animated toast notification (`COPIED: manojps60281@gmail.com`).
+   - 1-click **Copy Email** button with an instant animated toast notification (`COPIED: manojmanoj60281@gmail.com`).
    - Instant **Download CV (PDF)** action.
 
 6. **The Chronological Record & Credibility (`#record`)**:
    - Scroll-driven vertical spine connecting real academic and development milestones (2025 through 2026).
-   - "What Others Say" endorsement strip with clean placeholder cards marked `[Recommendation Pending]` with professor and mentor titles ready to populate.
+   - "Achievements & Recognition" strip grounded in public repositories (`DataPulse`, `TaskFlow`).
 
 7. **Engineering Polish & Accessibility**:
    - OpenGraph and Twitter cards configured for social previews.

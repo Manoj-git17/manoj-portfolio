@@ -47,7 +47,7 @@ function generateGroundedFallbackResponse(userPrompt: string): string {
 • **Overview:** ${tf?.description}
 • **Architecture:** React.js frontend, Express.js & Node.js backend, SQLite database, and Google Gemini 1.5 API.
 • **Key Capabilities:** Gemini-powered daily planning, automated task decomposition, priority matrices, and productivity analytics.
-• **Measured Verification:** 100% Deployed & Live on Render with JWT authentication.
+• **Measured Verification:** Deployed & live on Render with JWT authentication.
 • **Live Demo:** [ai-task-manager-frontend-x3og.onrender.com](${tf?.liveDemoUrl})
 • **Repository:** [GitHub](${tf?.githubUrl})`;
   }
@@ -64,7 +64,7 @@ function generateGroundedFallbackResponse(userPrompt: string): string {
 
 • **What it is:** A full-stack data analytics platform that transforms raw sales data into business intelligence via an automated ETL pipeline, star-schema warehouse, and interactive dashboards with AI query assistance.
 • **Architecture:** React 19 + Vite frontend, asynchronous FastAPI REST backend, and PostgreSQL/SQLite with SQLAlchemy.
-• **Measured Verification:** 38/38 automated tests passed (100% CI pass rate) and sub-second query response times.
+• **Measured Verification:** 38/38 automated Pytests passed covering ETL, schema integrity, and API endpoints.
 • **Live Demo:** [data-pulse-phi-six.vercel.app](${dp?.liveDemoUrl})
 • **Repository:** [GitHub](${dp?.githubUrl})`;
   }
@@ -81,9 +81,8 @@ function generateGroundedFallbackResponse(userPrompt: string): string {
     return `Manoj has practical, production-style experience in **Data Engineering & ETL Pipelines**:
 
 1. **Relational Data Warehousing:** Designed a star schema (fact_sales with customer & product dimensions) enforcing 3NF normalization and transactional integrity.
-2. **Automated ETL Pipelines:** Built automated Python/Pandas ingestion pipelines with streaming chunk processing, automated schema validation, and IQR/Z-score outlier detection.
-3. **Zero Data Leakage:** Engineered strict preprocessing isolation across train/test splits for machine learning benchmarks.
-4. **Core Tools:** Python, SQL (complex joins, aggregations, window functions), Pandas, NumPy, SQLAlchemy, and PostgreSQL.`;
+2. **Automated ETL Pipelines:** Built Python/Pandas ingestion and quarantine logic for invalid records inside DataPulse.
+3. **Core Tools:** Python, SQL, Pandas, NumPy, SQLAlchemy, and PostgreSQL.`;
   }
 
   // 3. Internship Availability / Start Date / Role
@@ -101,7 +100,8 @@ function generateGroundedFallbackResponse(userPrompt: string): string {
 • **Target Roles:** ${PORTFOLIO_DATA.personal.targetRole}
 • **Timeline:** ${PORTFOLIO_DATA.personal.internshipAvailability}
 • **Status:** Actively open to internships and co-op opportunities.
-• **Location:** ${PORTFOLIO_DATA.personal.location} (open to remote or on-site opportunities).
+• **Location:** ${PORTFOLIO_DATA.personal.location}
+• **Internship Locations:** ${PORTFOLIO_DATA.personal.workPreferences}
 • **Direct Email:** ${PORTFOLIO_DATA.personal.email}`;
   }
 
@@ -138,6 +138,8 @@ function generateGroundedFallbackResponse(userPrompt: string): string {
     return `**Academic Dossier:**
 
 • **Degree:** ${PORTFOLIO_DATA.education.degree}
+• **Institution:** ${PORTFOLIO_DATA.education.institution}
+• **Status:** ${PORTFOLIO_DATA.education.currentStatus}
 • **Timeline:** ${PORTFOLIO_DATA.education.timeline} (Expected Graduation: ${PORTFOLIO_DATA.education.expectedGraduation})
 • **Core Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Linear Algebra, Probability & Statistics, Database Management Systems, and Machine Learning Fundamentals.`;
   }

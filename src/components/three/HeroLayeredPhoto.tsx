@@ -363,7 +363,7 @@ export const HeroLayeredPhoto: React.FC<HeroLayeredPhotoProps> = ({ scrollProgre
               anchorX="left"
               anchorY="middle"
             >
-              loc: "Bengaluru, Karnataka, India";
+              loc: "Chitradurga / Kolhapur, IN";
             </Text>
             <Text
               position={[-1.4, -0.45, 0.05]}
@@ -393,7 +393,7 @@ export const HeroLayeredPhoto: React.FC<HeroLayeredPhotoProps> = ({ scrollProgre
               anchorX="center"
               anchorY="middle"
             >
-              38/38 PYTESTS PASS // CI 100%
+              38/38 PYTESTS PASSING
             </Text>
           </group>
         </Float>

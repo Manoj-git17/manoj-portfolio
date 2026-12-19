@@ -254,7 +254,7 @@ export const HeroSubject: React.FC<HeroSubjectProps> = ({ onOpenResume }) => {
               {`0${TOTAL_PROJECTS_COUNT}`}
             </span>
             <span className="font-mono text-[10px] uppercase tracking-wider text-[#F2EFE6]/70 mt-1.5 leading-tight">
-              Systems Built
+              Deployed Projects
             </span>
           </div>
 
@@ -397,7 +397,7 @@ export const HeroSubject: React.FC<HeroSubjectProps> = ({ onOpenResume }) => {
                 {`0${TOTAL_PROJECTS_COUNT}`}
               </span>
               <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-[#F2EFE6]/70 mt-1">
-                Engineering Systems
+                Deployed Projects
               </span>
             </div>
 

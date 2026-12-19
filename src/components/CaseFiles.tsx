@@ -7,7 +7,7 @@ import { GithubIcon } from './Icons';
 export const CaseFiles: React.FC = () => {
   const [hoveredProject, setHoveredProject] = useState<string | null>(null);
 
-  // 5 Prioritized Projects as specified by technical recruiter & engineering guidelines
+  // Deployed public projects
   const projects = PORTFOLIO_DATA.projects;
 
   return (
@@ -25,7 +25,7 @@ export const CaseFiles: React.FC = () => {
             </div>
 
             <h2 className="font-display uppercase text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight text-[#0E0E0E] leading-normal overflow-visible py-1">
-              {projects.length} SYSTEMS.{' '}
+              {projects.length} PROJECTS.{' '}
               <span className="font-serif italic font-normal text-[#0E0E0E] bg-[#FFD60A] px-3 sm:px-4 py-1 rounded-sm inline-block transform -rotate-1 shadow-sm">
                 Built &amp; Deployed.
               </span>
@@ -37,7 +37,7 @@ export const CaseFiles: React.FC = () => {
           </p>
         </div>
 
-        {/* 5 Prioritized Project Panels with Consistent Formatting */}
+        {/* Deployed Project Panels with Consistent Formatting */}
         <div className="space-y-12 sm:space-y-16">
           {projects.map((project, index) => {
             const projectNumber = `0${index + 1}`;

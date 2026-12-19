@@ -43,7 +43,9 @@ LinkedIn: ${PORTFOLIO_DATA.personal.linkedin}
 Availability: ${PORTFOLIO_DATA.personal.internshipAvailability}
 
 EDUCATION:
-- ${PORTFOLIO_DATA.education.degree} (${PORTFOLIO_DATA.education.currentStatus})
+- ${PORTFOLIO_DATA.education.degree}
+- ${PORTFOLIO_DATA.education.institution}
+- Status: ${PORTFOLIO_DATA.education.currentStatus}
 - Expected Graduation: ${PORTFOLIO_DATA.education.expectedGraduation}
 - Key Focus: Data Structures, Algorithms, Mathematics, Relational Databases, Machine Learning Foundations
 
@@ -52,7 +54,7 @@ TECHNICAL SKILLS:
 - AI & Machine Learning: Machine Learning, Scikit-Learn, Feature Engineering, Model Evaluation, Gemini API
 - Data Science & Analytics: Exploratory Data Analysis, Pandas, NumPy, Data Cleaning, Statistical Analysis
 - Data Engineering: ETL Pipelines, Star Schema Modeling, Data Ingestion, Data Warehousing Concepts
-- Backend Development: FastAPI, Flask, Node.js, Express, REST APIs
+- Backend Development: FastAPI, Node.js, Express, REST APIs
 - Databases: PostgreSQL, SQLite, SQLAlchemy
 - Developer Tools: Git, GitHub, VS Code, Linux CLI
 
@@ -62,30 +64,14 @@ SELECTED PROJECTS:
    - Problem: Eliminates manual spreadsheet calculations and disparate CSV reports.
    - Built: Full-stack analytics system with automated Python ingestion, a 3NF star-schema warehouse, async FastAPI REST endpoints, and an interactive React 19 dashboard.
    - Verified Results: 38/38 automated Pytests passed covering ETL validation, schema integrity, and API endpoint contracts.
+   - Repository: https://github.com/Manoj-git17/DataPulse
 
 2. TaskFlow — AI-Powered Task Management
    Stack: React.js, Vite, Node.js, Express.js, SQLite, Google Gemini API, JWT
    - Problem: Reduces manual scheduling friction by converting broad goals into structured daily tasks.
    - Built: Full-stack task management application with React.js frontend, Express.js backend, SQLite persistence, and Google Gemini API integration.
    - Verified Results: Deployed live on Render cloud platform with persistent SQLite database state and authenticated workflows.
-
-3. Machine Learning Classification Project
-   Stack: Python, Scikit-Learn, Pandas, NumPy, Matplotlib
-   - Problem: Evaluates baseline classification models against standardized tabular datasets to compare predictive metrics.
-   - Built: Python evaluation workbench implementing logistic regression, decision trees, and k-NN with stratified 5-fold cross-validation.
-   - Verified Results: Benchmarked precision, recall, and ROC-AUC metrics with strict train/test split isolation.
-
-4. Automated Data Pipeline
-   Stack: Python, Pandas, NumPy, SQL, SQLite
-   - Problem: Standardizes ingestion of heterogeneous tabular files to detect corrupted records before database loading.
-   - Built: Modular Python ETL pipeline supporting streaming chunk processing, schema validation, and summary reporting.
-   - Verified Results: Tested transformation logic and statistical anomaly detection on sample CSV datasets.
-
-5. Algorithmic Systems in C++
-   Stack: Modern C++17, STL, CMake
-   - Problem: Explores fundamental data structures and graph traversal performance with low-level memory control.
-   - Built: C++17 library of balanced search trees, graph representations, and pathfinding algorithms (BFS, DFS, Dijkstra).
-   - Verified Results: Unit-tested pathfinding algorithms confirming asymptotic correctness and RAII resource safety.
+   - Repository: https://github.com/Manoj-git17/ai-task-manager
 `.trim();
 
     navigator.clipboard.writeText(resumeText);
@@ -190,9 +176,14 @@ SELECTED PROJECTS:
             </h2>
             <div className="space-y-1.5">
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-1">
-                <h3 className="text-[15px] sm:text-[16px] font-semibold text-[#1D1D1F] break-words">
-                  {PORTFOLIO_DATA.education.degree}
-                </h3>
+                <div>
+                  <h3 className="text-[15px] sm:text-[16px] font-semibold text-[#1D1D1F] break-words">
+                    {PORTFOLIO_DATA.education.degree}
+                  </h3>
+                  <p className="text-[13px] sm:text-[13.5px] text-[#424245] font-medium">
+                    {PORTFOLIO_DATA.education.institution}
+                  </p>
+                </div>
                 <span className="text-[12px] sm:text-[13px] font-mono text-[#86868B] shrink-0 mt-0.5 sm:mt-0 font-medium">
                   {PORTFOLIO_DATA.education.currentStatus} · Expected {PORTFOLIO_DATA.education.expectedGraduation}
                 </span>
@@ -237,7 +228,7 @@ SELECTED PROJECTS:
                 <strong className="font-semibold text-[#1D1D1F] block text-[12.5px] sm:text-[13px] mb-0.5 font-mono">
                   Backend Development:
                 </strong>
-                <p className="text-[#555558]">FastAPI, Flask, Node.js, Express, REST APIs</p>
+                <p className="text-[#555558]">FastAPI, Node.js, Express, REST APIs</p>
               </div>
               <div>
                 <strong className="font-semibold text-[#1D1D1F] block text-[12.5px] sm:text-[13px] mb-0.5 font-mono">
@@ -254,10 +245,10 @@ SELECTED PROJECTS:
             </div>
           </div>
 
-          {/* Selected Projects: 5 Prioritized Projects */}
+          {/* Selected Projects: Public Deployed Projects */}
           <div className="space-y-3 sm:space-y-4">
             <h2 className="text-[11.5px] sm:text-[13px] font-mono uppercase tracking-wider text-[#86868B] border-b border-black/[0.06] pb-1.5 font-bold">
-              PRIORITIZED TECHNICAL PROJECTS
+              DEPLOYED TECHNICAL PROJECTS
             </h2>
             <div className="space-y-3.5 sm:space-y-4">
               {PORTFOLIO_DATA.projects.map((proj, idx) => (

@@ -27,38 +27,14 @@ const RING_PROJECTS = [
     metric: 'Live Deployed on Render',
     number: '02',
   },
-  {
-    id: 'ml-classification-workbench',
-    title: 'ML CLASSIFICATION',
-    category: 'MODEL EVALUATION WORKBENCH',
-    stack: 'Python · Scikit-Learn · Stratified 5-Fold',
-    metric: 'Stratified 5-Fold CV',
-    number: '03',
-  },
-  {
-    id: 'automated-data-pipeline',
-    title: 'DATA PIPELINE',
-    category: 'STREAMING TABULAR ETL',
-    stack: 'Python · Pandas · Chunk Streaming · IQR',
-    metric: 'Chunk Streaming ETL',
-    number: '04',
-  },
-  {
-    id: 'cpp-algorithmic-systems',
-    title: 'C++ ALGORITHMS',
-    category: 'SYSTEMS & GRAPH TRAVERSALS',
-    stack: 'Modern C++17 · STL · Graphs · CMake',
-    metric: 'Modern C++17 RAII',
-    number: '05',
-  },
 ];
 
 export const ProjectsRing: React.FC<ProjectsRingProps> = ({ scrollProgress, onSelectProject }) => {
   const ringRef = useRef<THREE.Group>(null);
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
 
-  // Radius of the 3D screens circle
-  const radius = 6.2;
+  // Radius sized cleanly for 2 opposing showcase screens
+  const radius = 3.8;
 
   useFrame((state, delta) => {
     if (!ringRef.current) return;

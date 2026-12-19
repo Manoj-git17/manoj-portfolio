@@ -29,7 +29,7 @@ const BACKGROUND_TAGS = [
   { text: 'POSTGRESQL', pos: [3.8, 4.5, -8.5] as [number, number, number] },
   { text: 'ETL PIPELINES', pos: [6.8, 4.0, -8.0] as [number, number, number] },
   { text: 'DATA MODELING', pos: [-6.4, -0.8, -7.5] as [number, number, number] },
-  { text: 'C++ SYSTEMS', pos: [6.2, -0.8, -7.5] as [number, number, number] },
+  { text: 'REACT 19', pos: [6.2, -0.8, -7.5] as [number, number, number] },
 ];
 
 /* -------------------------------------------------------------------------- */

@@ -41,7 +41,7 @@ export const RecruiterModal: React.FC<RecruiterModalProps> = ({
 
   const scrollToProjects = () => {
     onClose();
-    const el = document.getElementById('projects');
+    const el = document.getElementById('case-files') || document.getElementById('projects');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }
@@ -99,6 +99,9 @@ export const RecruiterModal: React.FC<RecruiterModalProps> = ({
               </span>
               <p className="text-[#F2EFE6] font-bold">
                 {PORTFOLIO_DATA.education.degree} ({PORTFOLIO_DATA.education.currentStatus})
+              </p>
+              <p className="text-[#F2EFE6]/70 text-[11px]">
+                {PORTFOLIO_DATA.education.institution}
               </p>
             </div>
 
@@ -231,7 +234,7 @@ export const RecruiterModal: React.FC<RecruiterModalProps> = ({
               >
                 <div className="flex items-center gap-2">
                   <Sparkles className="w-4 h-4 text-[#FFD60A]" />
-                  <span>Projects (5)</span>
+                  <span>Projects ({PORTFOLIO_DATA.projects.length})</span>
                 </div>
                 <ExternalLink className="w-3 h-3" />
               </button>

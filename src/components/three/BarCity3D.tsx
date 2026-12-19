@@ -95,7 +95,7 @@ export const BarCity3D: React.FC<BarCity3DProps> = ({ scrollProgress }) => {
           anchorX="center"
           anchorY="middle"
         >
-          112 TEMPORAL DATA BLOCKS · BENGALURU, IN
+          112 TEMPORAL DATA BLOCKS · KOLHAPUR, IN
         </Text>
       </group>
 

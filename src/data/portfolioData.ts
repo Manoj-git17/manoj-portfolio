@@ -47,22 +47,24 @@ export const PORTFOLIO_DATA = {
     wordmark: 'MANOJ P.S.',
     role: 'AI & Data Science Undergraduate | Aspiring AI Engineer & Data Scientist',
     academicDegree: 'B.Tech — Artificial Intelligence & Data Science',
-    currentAcademicStatus: '3rd Semester Undergraduate',
+    institution: 'NIAT, Sanjay Ghodawat University, Kolhapur',
+    currentAcademicStatus: 'Entering 4th Semester (Jan 2027)',
     expectedGraduation: '2029',
     timeline: '2025 – 2029',
-    bioHeadline: 'Undergraduate student in Artificial Intelligence & Data Science with hands-on focus in Machine Learning, Data Science, and Data Engineering.',
+    bioHeadline: 'Undergraduate student in Artificial Intelligence & Data Science at NIAT, Sanjay Ghodawat University, Kolhapur, with hands-on focus in Machine Learning, Data Science, and Data Engineering.',
     bioSubtitle:
-      'Building intelligent applications, scalable ETL pipelines, and data-driven systems using Python and modern engineering practices.',
+      'Building intelligent applications, automated ETL pipelines, and data-driven systems using Python and modern engineering practices.',
     description:
-      'AI & Data Science undergraduate and aspiring AI engineer. Passionate about machine learning systems, data engineering pipelines, and building reliable software applications.',
-    email: 'manojps60281@gmail.com',
+      'AI & Data Science undergraduate at NIAT, Sanjay Ghodawat University, Kolhapur. Focused on machine learning systems, data engineering pipelines, and building reliable full-stack applications.',
+    email: 'manojmanoj60281@gmail.com',
     github: 'https://github.com/Manoj-git17',
     linkedin: 'https://linkedin.com/in/manoj-aids',
-    location: 'Bengaluru, India',
+    location: 'Chitradurga, Karnataka · Studying in Kolhapur',
+    availabilityLocations: 'Remote · Bengaluru · Pune · Hyderabad',
     targetRole: 'AI/ML, Data Science & Software Engineering Intern',
     interestedRoles: 'AI/ML Intern | Data Science Intern | Data Engineering Intern | Software Engineering Intern',
-    workPreferences: 'Remote | Hybrid | On-site',
-    internshipAvailability: 'Currently open to AI/ML, Data Science, and Software Engineering internships.',
+    workPreferences: 'Remote · Bengaluru · Pune · Hyderabad',
+    internshipAvailability: 'Open to AI/ML, Data Science & Software Engineering internships from Jan 2027 for up to 6 months — remote, or on-site in Bengaluru, Pune, or Hyderabad.',
     isOpenToWork: true,
     codingProfiles: {
       leetcode: '',
@@ -125,7 +127,6 @@ export const PORTFOLIO_DATA = {
       description: 'RESTful API design, asynchronous services, and server architecture.',
       items: [
         { name: 'FastAPI' },
-        { name: 'Flask' },
         { name: 'Node.js' },
         { name: 'Express' },
         { name: 'REST APIs' },
@@ -154,7 +155,7 @@ export const PORTFOLIO_DATA = {
     },
   ] as SkillCategory[],
 
-  // 5 Prioritized Projects with Consistent, Concise Formatting
+  // Deployed Public Projects
   projects: [
     {
       id: 'datapulse',
@@ -228,114 +229,6 @@ export const PORTFOLIO_DATA = {
         'Secure token authentication with persistent SQLite storage',
       ],
     },
-    {
-      id: 'ml-classification-workbench',
-      title: 'Machine Learning Classification Project',
-      shortTitle: 'ML Classification',
-      tagline: 'Comparative machine learning classification testbed evaluating baseline algorithms with rigorous cross-validation.',
-      category: 'Machine Learning',
-      badge: 'APPLIED ML // BENCHMARK',
-      description:
-        'Comparative machine learning classification testbed evaluating baseline algorithms with rigorous cross-validation.',
-      problemSolved:
-        'Evaluates baseline classification models against standardized tabular datasets to compare predictive metrics with clean train/test isolation.',
-      whatIBuilt:
-        'Engineered a Python evaluation workbench implementing logistic regression, decision trees, and k-NN with stratified 5-fold cross-validation.',
-      keyContribution:
-        'Enforced strict isolation during feature scaling using Scikit-Learn transformers fitted only on training splits, generating confusion matrices and ROC-AUC curves.',
-      verifiedResults:
-        'Benchmarked precision, recall, and ROC-AUC metrics across algorithms using stratified 5-fold cross-validation.',
-      architecture: [
-        'StandardScaler and RobustScaler feature transformation pipelines',
-        'Stratified 5-Fold cross-validation execution harness',
-        'Precision-recall, ROC-AUC, and confusion matrix evaluation modules',
-        'Model comparison reports and metric visualization charts',
-      ],
-      diagramSteps: ['Raw Tabular Data', 'Isolated Feature Scaler', 'Stratified 5-Fold CV', 'ROC-AUC & Precision Metrics'],
-      metrics: ['Stratified 5-Fold CV', 'Train/Test Split Isolation', 'Confusion Matrix Analysis'],
-      technologies: ['Python', 'Scikit-Learn', 'Pandas', 'NumPy', 'Matplotlib'],
-      githubUrl: 'https://github.com/Manoj-git17/ML-Classification-Workbench',
-      liveDemoUrl: 'https://github.com/Manoj-git17/ML-Classification-Workbench#readme',
-      videoPreviewPath: '/videos/mllab-demo.mp4',
-      status: 'Completed',
-      highlights: [
-        'Strict isolation between training and evaluation splits',
-        'Transparent metric comparisons across classification baselines',
-        'Systematic hyperparameter evaluation across models',
-      ],
-    },
-    {
-      id: 'automated-data-pipeline',
-      title: 'Automated Data Pipeline',
-      shortTitle: 'Data Pipeline',
-      tagline: 'Modular Python data engineering pipeline for automated ingestion, schema validation, outlier detection, and statistical summary reporting.',
-      category: 'Data Engineering',
-      badge: 'DATA SYSTEMS // ETL',
-      description:
-        'Modular Python data engineering pipeline for automated ingestion, schema validation, outlier detection, and statistical summary reporting.',
-      problemSolved:
-        'Standardizes ingestion of heterogeneous tabular datasets to detect corrupted records and anomalies before warehouse insertion.',
-      whatIBuilt:
-        'Constructed a Python ETL pipeline supporting streaming chunk processing, schema validation, IQR outlier detection, and formatted Markdown profiling reports.',
-      keyContribution:
-        'Implemented chunk-based streaming to process datasets efficiently, built type-assertion routines, and generated automated audit summaries.',
-      verifiedResults:
-        'Tested transformation logic and statistical anomaly detection on sample CSV datasets with reproducible execution.',
-      architecture: [
-        'Streaming chunk parser supporting heterogeneous CSV datasets',
-        'Configurable schema validator enforcing strict type assertions',
-        'IQR and Z-score statistical outlier detection algorithms',
-        'Automated report generator outputting structured markdown logs',
-      ],
-      diagramSteps: ['Streaming CSV Ingestion', 'Schema Type Validator', 'IQR Outlier Filter', 'Structured Markdown Report'],
-      metrics: ['Chunk Streaming Ingestion', 'Type-Safe Validation', 'Automated Audit Reports'],
-      technologies: ['Python', 'Pandas', 'NumPy', 'SQL', 'SQLite'],
-      githubUrl: 'https://github.com/Manoj-git17/data-pipeline-insights',
-      liveDemoUrl: 'https://github.com/Manoj-git17/data-pipeline-insights#readme',
-      videoPreviewPath: '/videos/pipeline-demo.mp4',
-      status: 'Completed',
-      highlights: [
-        'Chunk-based ingestion prevents memory bloat on large datasets',
-        'Deterministic assertions ensure reproducible transformation states',
-        'Automated generation of profiling dossiers and outlier flags',
-      ],
-    },
-    {
-      id: 'cpp-algorithmic-systems',
-      title: 'Algorithmic Systems in C++',
-      shortTitle: 'C++ Systems',
-      tagline: 'High-performance C++ implementation of fundamental data structures, graph traversals, and computational complexity benchmarks.',
-      category: 'Systems & Algorithms',
-      badge: 'SYSTEMS // C++17',
-      description:
-        'High-performance C++ implementation of fundamental data structures, graph traversals, and computational complexity benchmarks.',
-      problemSolved:
-        'Deepens understanding of memory management, pointer safety, and asymptotic computational efficiency in low-level systems.',
-      whatIBuilt:
-        'Developed a modern C++17 library of fundamental data structures, adjacency-list graph representations, and pathfinding algorithms (BFS, DFS, Dijkstra).',
-      keyContribution:
-        'Utilized RAII resource management for memory safety, designed modular graph classes, and authored empirical timing benchmarks for asymptotic complexity.',
-      verifiedResults:
-        'Unit-tested pathfinding and traversal algorithms confirming asymptotic correctness across various graph topologies.',
-      architecture: [
-        'Modern C++17 template-based header implementations',
-        'Adjacency-list graph representation for shortest-path algorithms',
-        'Automated unit test suite validating edge cases and pointer boundaries',
-        'Benchmarking harness measuring execution time across varying input sizes',
-      ],
-      diagramSteps: ['C++17 Template Classes', 'Graph Data Structures', 'BFS / DFS / Dijkstra', 'Traversal Test Suite'],
-      metrics: ['Modern C++17 RAII', 'O(V + E) Traversals', 'Unit Tested Graph Engine'],
-      technologies: ['C++', 'STL', 'CMake'],
-      githubUrl: 'https://github.com/Manoj-git17/cpp-algorithmic-systems',
-      liveDemoUrl: 'https://github.com/Manoj-git17/cpp-algorithmic-systems#readme',
-      videoPreviewPath: '/videos/pipeline-demo.mp4',
-      status: 'Completed',
-      highlights: [
-        'Memory-safe RAII implementations of fundamental structures',
-        'Clean separation of concerns with modern C++17 idioms',
-        'Empirical verification of graph traversal runtimes',
-      ],
-    },
   ] as Project[],
 
   achievements: [
@@ -348,35 +241,20 @@ export const PORTFOLIO_DATA = {
       date: '2026',
     },
     {
-      title: 'Production Deployments on Render & Vercel',
+      title: 'Public Deployments on Render & Vercel',
       category: 'CLOUD DEPLOYMENT',
       metric: 'DEPLOYED LIVE',
       description:
-        'Configured full-stack microservices with automated GitHub CI/CD integration, persistent database schemas, and CORS security hardening.',
+        'Built full-stack applications with persistent database schemas and CORS configuration, deployed publicly on Vercel and Render.',
       date: '2026',
-    },
-    {
-      title: 'Isolated ML Preprocessing Pipeline',
-      category: 'DATA SCIENCE',
-      metric: 'SPLIT INTEGRITY',
-      description:
-        'Implemented strict train/test data separation using Scikit-Learn transformers fitted exclusively on training splits with stratified cross-validation.',
-      date: '2026',
-    },
-    {
-      title: 'RAII Memory Management in C++17',
-      category: 'SYSTEMS RIGOR',
-      metric: 'STRUCTURED MEMORY',
-      description:
-        'Implemented graph traversals and tree structures in modern C++17 with RAII pointers and comprehensive edge-case test harnesses.',
-      date: '2025 – 2026',
     },
   ],
 
   education: {
     degree: 'B.Tech — Artificial Intelligence & Data Science',
-    status: 'Undergraduate Engineering Student (3rd Semester)',
-    currentStatus: '3rd Semester Undergraduate',
+    institution: 'NIAT, Sanjay Ghodawat University, Kolhapur',
+    status: 'Entering 4th Semester (Jan 2027)',
+    currentStatus: 'Entering 4th Semester (Jan 2027)',
     expectedGraduation: '2029',
     timeline: '2025 – 2029',
     keyFocus: 'Data Structures, Algorithms, Mathematics, Database Systems, Machine Learning Foundations',
@@ -408,4 +286,4 @@ export const PORTFOLIO_DATA = {
 };
 
 export const TOTAL_PROJECTS_COUNT = PORTFOLIO_DATA.projects.length;
-export const FLAGSHIP_PROJECTS_COUNT = 5;
+export const FLAGSHIP_PROJECTS_COUNT = PORTFOLIO_DATA.projects.length;
