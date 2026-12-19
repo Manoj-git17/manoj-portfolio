@@ -3,11 +3,7 @@ import { PORTFOLIO_DATA } from '../data/portfolioData';
 import { Copy, Check, ArrowUpRight, FileText, Send, MapPin, Calendar, Briefcase } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 
-interface HireMeProps {
-  onOpenResume: () => void;
-}
-
-export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
+export const HireMe: React.FC = () => {
   const [copied, setCopied] = useState<boolean>(false);
   const email = PORTFOLIO_DATA.personal.email;
 
@@ -173,8 +169,9 @@ export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
               <ArrowUpRight className="w-4 h-4 text-[#0E0E0E] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
 
-            <button
-              onClick={onOpenResume}
+            <a
+              href="/Manoj_PS_Resume.pdf"
+              download="Manoj_PS_Resume.pdf"
               className="p-5 rounded-2xl border-2 border-[#0E0E0E] bg-[#FFFFFF] hover:bg-[#F9F7F1] flex items-center justify-between group transition-all duration-200 text-left cursor-pointer"
             >
               <div className="flex items-center gap-3">
@@ -191,7 +188,7 @@ export const HireMe: React.FC<HireMeProps> = ({ onOpenResume }) => {
                 </div>
               </div>
               <ArrowUpRight className="w-4 h-4 text-[#0E0E0E] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </button>
+            </a>
           </div>
         </div>
 

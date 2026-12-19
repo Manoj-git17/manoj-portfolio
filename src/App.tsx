@@ -104,7 +104,7 @@ export const App: React.FC = () => {
         {/* Main Magazine Chapters (relative z-10) */}
         <main className="relative z-10">
           {/* CHAPTER 01: SUBJECT (Hero, Dark / 3D Layered) */}
-          <HeroSubject onOpenResume={handleOpenResume} />
+          <HeroSubject />
 
           {/* INFINITE SKILLS MARQUEE TRANSITION */}
           <SkillsMarquee />
@@ -122,7 +122,7 @@ export const App: React.FC = () => {
           <Record />
 
           {/* CHAPTER 06: HIRE ME (Interactive Puppet String Button, Cream) */}
-          <HireMe onOpenResume={handleOpenResume} />
+          <HireMe />
         </main>
 
         {/* Discreet Academic Resume Modal */}
@@ -135,10 +135,6 @@ export const App: React.FC = () => {
         <RecruiterModal
           isOpen={recruiterOpen}
           onClose={() => setRecruiterOpen(false)}
-          onOpenResume={() => {
-            setRecruiterOpen(false);
-            handleOpenResume();
-          }}
         />
 
         {/* Project Inspection Modal (accessible from 3D screens or CaseFiles) */}

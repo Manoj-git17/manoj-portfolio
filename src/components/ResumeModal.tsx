@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { X, Printer, Copy, Check, ExternalLink } from 'lucide-react';
+import { X, Download, Copy, Check, ExternalLink } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 
 interface ResumeModalProps {
@@ -27,10 +27,6 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
   }, [isOpen, onClose]);
 
   if (!isOpen) return null;
-
-  const handlePrint = () => {
-    window.print();
-  };
 
   const handleCopyText = () => {
     const resumeText = `
@@ -100,15 +96,16 @@ SELECTED PROJECTS:
           </div>
 
           <div className="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
-            <button
-              onClick={handlePrint}
+            <a
+              href="/Manoj_PS_Resume.pdf"
+              download="Manoj_PS_Resume.pdf"
               className="inline-flex items-center space-x-1 sm:space-x-1.5 px-2.5 sm:px-3 py-1.5 text-[11.5px] sm:text-[12px] font-medium text-[#1D1D1F] bg-[#FFFFFF] hover:bg-[#F5F5F7] border border-black/[0.08] rounded-full transition-colors cursor-pointer min-h-[36px]"
-              title="Print or Save as PDF"
+              title="Download PDF resume"
             >
-              <Printer className="w-3.5 h-3.5 text-[#6E6E73]" />
-              <span className="sm:hidden">Print</span>
-              <span className="hidden sm:inline">Print / PDF</span>
-            </button>
+              <Download className="w-3.5 h-3.5 text-[#6E6E73]" />
+              <span className="sm:hidden">PDF</span>
+              <span className="hidden sm:inline">Download PDF</span>
+            </a>
 
             <button
               onClick={handleCopyText}

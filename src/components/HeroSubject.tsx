@@ -3,10 +3,6 @@ import { ArrowDownRight, FileText, Sparkles } from 'lucide-react';
 import { PORTFOLIO_DATA, TOTAL_PROJECTS_COUNT } from '../data/portfolioData';
 import { MAGAZINE_THEME } from '../theme/tokens';
 
-interface HeroSubjectProps {
-  onOpenResume?: () => void;
-}
-
 // Auto light-sweep position (for mobile where no cursor exists)
 function useAutoLightSweep(isMobile: boolean) {
   const [sweepX, setSweepX] = useState(50);
@@ -62,7 +58,7 @@ function useGyroTilt(isMobile: boolean) {
   return tilt;
 }
 
-export const HeroSubject: React.FC<HeroSubjectProps> = ({ onOpenResume }) => {
+export const HeroSubject: React.FC = () => {
   const [isMobile, setIsMobile] = useState(() => typeof window !== 'undefined' && window.innerWidth <= 768);
 
   useEffect(() => {
@@ -282,13 +278,14 @@ export const HeroSubject: React.FC<HeroSubjectProps> = ({ onOpenResume }) => {
             <ArrowDownRight className="w-4 h-4" />
           </button>
 
-          <button
-            onClick={onOpenResume}
+          <a
+            href="/Manoj_PS_Resume.pdf"
+            download="Manoj_PS_Resume.pdf"
             className="w-full min-h-[48px] inline-flex items-center justify-center gap-2 rounded-full bg-[#18181A]/95 text-[#F2EFE6] border-2 border-[#F2EFE6]/30 font-mono text-[13px] font-bold tracking-wider uppercase transition-all active:scale-[0.98] cursor-pointer backdrop-blur-sm"
           >
             <FileText className="w-4 h-4 text-[#FFD60A]" />
             <span>Download Resume</span>
-          </button>
+          </a>
         </div>
       </section>
     );
@@ -421,13 +418,14 @@ export const HeroSubject: React.FC<HeroSubjectProps> = ({ onOpenResume }) => {
               <ArrowDownRight className="w-4 h-4" />
             </button>
 
-            <button
-              onClick={onOpenResume}
+            <a
+              href="/Manoj_PS_Resume.pdf"
+              download="Manoj_PS_Resume.pdf"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#18181A]/90 hover:bg-[#222222] text-[#F2EFE6] border-2 border-[#F2EFE6]/30 hover:border-[#FFD60A] font-mono text-[13px] font-bold tracking-wider uppercase transition-all duration-200 hover:-translate-y-0.5 cursor-pointer backdrop-blur-sm"
             >
               <FileText className="w-4 h-4 text-[#FFD60A]" />
               <span>Download Resume</span>
-            </button>
+            </a>
           </div>
         </div>
 

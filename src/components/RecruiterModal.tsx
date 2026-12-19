@@ -6,13 +6,11 @@ import { GithubIcon, LinkedinIcon } from './Icons';
 interface RecruiterModalProps {
   isOpen: boolean;
   onClose: () => void;
-  onOpenResume: () => void;
 }
 
 export const RecruiterModal: React.FC<RecruiterModalProps> = ({
   isOpen,
   onClose,
-  onOpenResume,
 }) => {
   const [copied, setCopied] = useState(false);
 
@@ -287,16 +285,14 @@ export const RecruiterModal: React.FC<RecruiterModalProps> = ({
               <span>Send Mail</span>
             </a>
 
-            <button
-              onClick={() => {
-                onClose();
-                onOpenResume();
-              }}
+            <a
+              href="/Manoj_PS_Resume.pdf"
+              download="Manoj_PS_Resume.pdf"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FFD60A] hover:bg-[#ffe043] text-[#0E0E0E] font-mono text-xs font-bold uppercase tracking-wider transition-transform hover:scale-105 cursor-pointer shadow-md"
             >
               <FileText className="w-3.5 h-3.5" />
               <span>Download Resume / CV</span>
-            </button>
+            </a>
           </div>
         </div>
       </div>
